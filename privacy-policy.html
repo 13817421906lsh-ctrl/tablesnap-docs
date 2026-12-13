@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TableSnap</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 24px; font-size: 17px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TableSnap Privacy Policy</h1>
+    <p class="meta">Effective Date: December 2026 &middot; <a href="./index.html">Back to TableSnap</a></p>
+
+    <p>
+      <strong>TableSnap</strong> ("the Extension") is built with a strict local-first architecture. Your webpage data stays on your device.
+    </p>
+
+    <h2>1. Zero Telemetry &amp; Zero Data Collection</h2>
+    <p>
+      TableSnap does not collect, store, track, sell, or transmit your browsing history, webpage contents, extracted tables, or personal information to any developer-owned server or third-party analytics service.
+    </p>
+
+    <h2>2. 100% Local Processing</h2>
+    <p>
+      All DOM scanning, table and list detection, data cleaning (deduplication, number parsing, regex transforms, email/URL splitting), and file generation (<code>.csv</code>, <code>.tsv</code>, <code>.md</code>, <code>.json</code>, <code>.xlsx</code>) execute strictly inside your local Chrome browser memory.
+    </p>
+
+    <h2>3. Local Storage Usage</h2>
+    <p>
+      TableSnap uses Chrome's <code>chrome.storage.local</code> API solely to persist your optional domain cleaning recipes and your Pro license activation state on your own machine.
+    </p>
+
+    <h2>4. Optional Pro License Verification</h2>
+    <p>
+      If you purchase a Pro license and paste your license key inside TableSnap, the extension sends one HTTPS verification request directly to Gumroad's official API (<code>https://api.gumroad.com/v2/licenses/verify</code>) containing your license key and product identifier to validate your purchase. No webpage or table data is ever included in that request.
+    </p>
+
+    <h2>5. Permissions Explained</h2>
+    <ul>
+      <li><strong>activeTab &amp; scripting</strong>: Used strictly on demand when you click Rescan, Pick on Page, or Capture to read tables/lists from the currently active tab.</li>
+      <li><strong>sidePanel</strong>: Displays the TableSnap preview and cleaning controls alongside your active tab.</li>
+      <li><strong>storage</strong>: Saves your local domain recipes and Pro activation status.</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p>
+      For support or privacy inquiries, please contact: <a href="mailto:support@tablesnap.app">support@tablesnap.app</a>
+    </p>
+  </main>
+</body>
+</html>
